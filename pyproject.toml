@@ -4,12 +4,12 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "bifrost-worker"
-version = "0.2.7"
+version = "0.2.8"
 description = "Trading daemon and account sync — Bifrost Trade system"
 readme = "README.md"
 requires-python = ">=3.11"
 dependencies = [
-    "bifrost-core>=0.39.0",
+    "bifrost-core>=0.60.1",
 ]
 
 [project.optional-dependencies]
