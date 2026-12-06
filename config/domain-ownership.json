@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "paths": {
+    ".": {
+      "domains": [
+        "payload"
+      ],
+      "basis": "repo root files of bifrost-trade-worker: the package, its build and its agent notes; a payload the platform runs (LAW-10)"
+    },
+    ".vscode": {
+      "domains": [
+        "payload"
+      ],
+      "basis": "bifrost-trade-worker: editor settings"
+    },
+    "config": {
+      "domains": [
+        "payload"
+      ],
+      "basis": "bifrost-trade-worker: this repo's own declarations (this ownership table and service config)"
+    },
+    "docs": {
+      "domains": [
+        "payload"
+      ],
+      "basis": "bifrost-trade-worker: its documentation"
+    },
+    "scripts": {
+      "domains": [
+        "payload"
+      ],
+      "basis": "bifrost-trade-worker: its build, check and operator scripts"
+    },
+    "src": {
+      "domains": [
+        "payload"
+      ],
+      "basis": "bifrost-trade-worker: the service's code"
+    },
+    "tests": {
+      "domains": [
+        "payload"
+      ],
+      "basis": "bifrost-trade-worker: its tests"
+    }
+  }
+}
